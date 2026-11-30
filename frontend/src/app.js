@@ -2,7 +2,7 @@
 
 import { initRouter } from './router.js';
 import { initCompose} from './compose.js';
-import { loadInbox } from './inbox.js';
+import { showInbox } from './inbox.js';
 
-initRouter({ inbox: loadInbox });
+initRouter({ inbox: showInbox });
 initCompose();
