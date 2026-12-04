@@ -1,5 +1,6 @@
 // frontend/src/inbox.js
 import { API_URL } from "./config.js";
+import { sanitizeToFragment } from "./sanitizer.js";
 
 const list = document.querySelector("#inbox-list");
 const reader = document.querySelector("#inbox-reader");
@@ -49,11 +50,7 @@ function renderReader(email) {
 
   const body = document.createElement("div");
   body.className = "body";
-  // TEMPORARY: raw HTML source shown as text. Safe but ugly; replaced by
-  // sanitized HTML rendering in the next step.
-  body.textContent = email.body_html;
-
-  reader.replaceChildren(title, meta, body);
+  body.replaceChild(sanitizeToFragment(email.body_html))
 }
 
 function select(id) {

@@ -1,5 +1,5 @@
 .meta { opacity: 0.7; }
-.body { white-space: pre-wrap; overflow-wrap: anywhere; }
+.body { overflow-wrap: anywhere; }
 
 label {
   padding: 10px;
