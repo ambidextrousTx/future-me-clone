@@ -7,9 +7,17 @@ A clone of FutureMe.org for local hosting
 * ?? for frontend
 
 ## Running tests (once the cluster is up)
+### Backend tests (in the container)
 ```bash
 $ docker compose exec backend pytest
 ```
+
+### Frontend tests (can be run locally)
+After doing an `npm install` from the `frontend` folder:
+```bash
+$ npm run test
+```
+
 
 ## Monorepo structure
 ```
